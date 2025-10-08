@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Validation</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 100px;
+            background-color: lavenderblush;
+        }
+        .error {
+            color: red;
+            font-size: 0.9em;
+        }
+        input {
+            margin-bottom: 10px;
+            padding: 8px;
+            width: 50%;
+            box-sizing: border-box;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Form Validation</h1>
+    <form id="myForm">
+        <input type="text" id="username" placeholder="Username" required>
+        <div id="usernameError" class="error"></div>
+        
+        <input type="email" id="email" placeholder="Email" required>
+        <div id="emailError" class="error"></div>
+        
+        <input type="password" id="password" placeholder="Password" required>
+        <div id="passwordError" class="error"></div>
+        
+        <button type="submit">Submit</button>
+    </form>
+
+    <script src="./scripts.js"></script>
+
+</body>
+</html>
